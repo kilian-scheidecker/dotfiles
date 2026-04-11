@@ -26,8 +26,20 @@ nwg-displays
 keepassxc
 pulse
 pipewire
+session
+*.settings-ported
+
+#rc files
+filetypesrc
+kdeglobals
+ktrashrc
+kwalletrc
+trashrc
 
 hypr/monitors/current_mode
 user-dirs.locale
 mimeapps.list
 user-dirs.dirs
+dolphinrc
+kiorc
+.gsd-keyboard.settings-ported
