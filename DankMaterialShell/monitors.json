@@ -1,0 +1,69 @@
+{
+  "version": 1,
+  "configurations": [
+    {
+      "id": "profile_1777386408493_iekcq4",
+      "name": "Home",
+      "outputs": {
+        "HDMI-A-1": {
+          "mode": "3840x2160@30.000",
+          "position": {
+            "x": 0,
+            "y": 0
+          },
+          "scale": 1.66796875,
+          "transform": "Normal",
+          "vrr": false,
+          "disabled": false,
+          "hyprland": {}
+        },
+        "eDP-1": {
+          "mode": null,
+          "position": {
+            "x": 0,
+            "y": 0
+          },
+          "scale": 1,
+          "transform": "Normal",
+          "vrr": false,
+          "disabled": false,
+          "hyprland": {
+            "disabled": false
+          }
+        }
+      }
+    },
+    {
+      "id": "profile_1777387518318_0nyje7",
+      "name": "Default",
+      "outputs": {
+        "eDP-1": {
+          "mode": "1920x1080@60.049",
+          "position": {
+            "x": 2304,
+            "y": 0
+          },
+          "scale": 1.5,
+          "transform": "Normal",
+          "vrr": false,
+          "disabled": false,
+          "hyprland": {
+            "disabled": false
+          }
+        },
+        "HDMI-A-1": {
+          "mode": "3840x2160@30.000",
+          "position": {
+            "x": 0,
+            "y": 0
+          },
+          "scale": 1.66796875,
+          "transform": "Normal",
+          "vrr": false,
+          "disabled": false,
+          "hyprland": {}
+        }
+      }
+    }
+  ]
+}
