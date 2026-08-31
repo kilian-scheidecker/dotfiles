@@ -299,32 +299,32 @@ hl.layer_rule({
     match = {
         namespace = "^(quickshell)$",
     },
-    no_anim = "on",
+    no_anim = 1,
 })
 
 hl.layer_rule({
     match = {
         namespace = "^dms:.*",
     },
-    no_anim = "on",
+    no_anim = 1,
 })
 
 -- source = ./dms/colors.conf
 
 -- source = ./dms/outputs.conf -> requires manual conversion
--- local outputs = require("_.dms.outputs")
+local outputs = require("dms.outputs")
 -- TODO: convert ./dms/outputs.conf to .lua and use require()
 
 -- source = ./dms/layout.conf -> requires manual conversion
--- local layout = require("_.dms.layout")
+local layout = require("dms.layout")
 -- TODO: convert ./dms/layout.conf to .lua and use require()
 
 -- source = ./dms/cursor.conf -> requires manual conversion
--- local cursor = require("_.dms.cursor")
+local cursor = require("dms.cursor")
 -- TODO: convert ./dms/cursor.conf to .lua and use require()
 
 -- source = ./dms/binds.conf -> requires manual conversion
--- local binds = require("_.dms.binds")
+local binds = require("dms.binds")
 -- TODO: convert ./dms/binds.conf to .lua and use require()
 
 -- Autostart

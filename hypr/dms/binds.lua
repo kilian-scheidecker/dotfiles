@@ -32,7 +32,7 @@ hl.bind("SUPER + SHIFT + Slash", hl.dsp.exec_cmd("dms ipc call keybinds toggle h
 
 -- === Security ===
 
-hl.bind("SUPER + ALT + L", hl.dsp.exec_cmd("dms ipc call lock lock"))
+hl.bind("SUPER + ALT + L", hl.dsp.exec_cmd("hyprlock"))
 
 hl.bind("SUPER + SHIFT + E", hl.dsp.exit())
 
@@ -72,11 +72,9 @@ hl.bind("SUPER + W", hl.dsp.window.close())
 
 hl.bind("SUPER + F", hl.dsp.window.fullscreen())
 
-hl.bind("SUPER + SHIFT + F", hl.dsp.window.fullscreen())
+hl.bind("SUPER + SHIFT + F", hl.dsp.window.float())
 
-hl.bind("SUPER + SHIFT + T", hl.dsp.window.float())
-
-hl.bind("SUPER + Q", hl.dsp.group.toggle())
+-- hl.bind("SUPER + Q", hl.dsp.group.toggle())
 
 hl.bind("SUPER + SHIFT + W", hl.dsp.exec_cmd("dms ipc call window-rules toggle"))
 
@@ -110,13 +108,13 @@ hl.bind("SUPER + SHIFT + up", hl.dsp.window.move({ direction = "up" }))
 
 hl.bind("SUPER + SHIFT + right", hl.dsp.window.move({ direction = "right" }))
 
-hl.bind("SUPER + SHIFT + H", hl.dsp.window.move({ direction = "left" }))
+-- hl.bind("SUPER + SHIFT + H", hl.dsp.window.move({ direction = "left" }))
 
-hl.bind("SUPER + SHIFT + J", hl.dsp.window.move({ direction = "down" }))
+-- hl.bind("SUPER + SHIFT + J", hl.dsp.window.move({ direction = "down" }))
 
-hl.bind("SUPER + SHIFT + K", hl.dsp.window.move({ direction = "up" }))
+-- hl.bind("SUPER + SHIFT + K", hl.dsp.window.move({ direction = "up" }))
 
-hl.bind("SUPER + SHIFT + L", hl.dsp.window.move({ direction = "right" }))
+-- hl.bind("SUPER + SHIFT + L", hl.dsp.window.move({ direction = "right" }))
 
 -- === Column Navigation ===
 
@@ -126,35 +124,35 @@ hl.bind("SUPER + End", hl.dsp.focus({ window = "last" }))
 
 -- === Monitor Navigation ===
 
-hl.bind("SUPER + CTRL + left", hl.dsp.focus("l"))
+hl.bind("SUPER + CTRL + left", hl.dsp.focus({ direction = "l" }))
 
-hl.bind("SUPER + CTRL + right", hl.dsp.focus("r"))
+hl.bind("SUPER + CTRL + right", hl.dsp.focus({ direction = "r" }))
 
-hl.bind("SUPER + CTRL + H", hl.dsp.focus("l"))
+hl.bind("SUPER + CTRL + H", hl.dsp.focus({ direction = "l" }))
 
-hl.bind("SUPER + CTRL + J", hl.dsp.focus("d"))
+hl.bind("SUPER + CTRL + J", hl.dsp.focus({ direction = "d" }))
 
-hl.bind("SUPER + CTRL + K", hl.dsp.focus("u"))
+hl.bind("SUPER + CTRL + K", hl.dsp.focus({ direction = "u" }))
 
-hl.bind("SUPER + CTRL + L", hl.dsp.focus("r"))
+hl.bind("SUPER + CTRL + L", hl.dsp.focus({ direction = "r" }))
 
 -- === Move to Monitor ===
 
-hl.bind("SUPER + SHIFT + CTRL + left", hl.dsp.window.move({ direction = "mon:l" }))
+hl.bind("SUPER + SHIFT + CTRL + left", hl.dsp.window.move({ monitor = "l" }))
 
-hl.bind("SUPER + SHIFT + CTRL + down", hl.dsp.window.move({ direction = "mon:d" }))
+hl.bind("SUPER + SHIFT + CTRL + down", hl.dsp.window.move({ monitor = "d" }))
 
-hl.bind("SUPER + SHIFT + CTRL + up", hl.dsp.window.move({ direction = "mon:u" }))
+hl.bind("SUPER + SHIFT + CTRL + up", hl.dsp.window.move({ monitor = "u" }))
 
-hl.bind("SUPER + SHIFT + CTRL + right", hl.dsp.window.move({ direction = "mon:r" }))
+hl.bind("SUPER + SHIFT + CTRL + right", hl.dsp.window.move({ monitor = "r" }))
 
-hl.bind("SUPER + SHIFT + CTRL + H", hl.dsp.window.move({ direction = "mon:l" }))
+hl.bind("SUPER + SHIFT + CTRL + H", hl.dsp.window.move({ monitor = "l" }))
 
-hl.bind("SUPER + SHIFT + CTRL + J", hl.dsp.window.move({ direction = "mon:d" }))
+hl.bind("SUPER + SHIFT + CTRL + J", hl.dsp.window.move({ monitor = "d" }))
 
-hl.bind("SUPER + SHIFT + CTRL + K", hl.dsp.window.move({ direction = "mon:u" }))
+hl.bind("SUPER + SHIFT + CTRL + K", hl.dsp.window.move({ monitor = "u" }))
 
-hl.bind("SUPER + SHIFT + CTRL + L", hl.dsp.window.move({ direction = "mon:r" }))
+hl.bind("SUPER + SHIFT + CTRL + L", hl.dsp.window.move({ monitor = "r" }))
 
 -- === Workspace Navigation ===
 
@@ -162,13 +160,13 @@ hl.bind("SUPER + Page_Down", hl.dsp.focus({ workspace = "e+1" }))
 
 hl.bind("SUPER + Page_Up", hl.dsp.focus({ workspace = "e-1" }))
 
-hl.bind("SUPER + CTRL + down", hl.dsp.window.move({ direction = "e+1" }))
+hl.bind("SUPER + CTRL + down", hl.dsp.window.move({ workspace = "e+1" }))
 
-hl.bind("SUPER + CTRL + up", hl.dsp.window.move({ direction = "e-1" }))
+hl.bind("SUPER + CTRL + up", hl.dsp.window.move({ workspace = "e-1" }))
 
-hl.bind("SUPER + CTRL + U", hl.dsp.window.move({ direction = "e+1" }))
+hl.bind("SUPER + CTRL + U", hl.dsp.window.move({ workspace = "e+1" }))
 
-hl.bind("SUPER + CTRL + I", hl.dsp.window.move({ direction = "e-1" }))
+hl.bind("SUPER + CTRL + I", hl.dsp.window.move({ workspace = "e-1" }))
 
 -- === Workspace Management ===
 
@@ -176,13 +174,13 @@ hl.bind("CTRL + SHIFT + R", hl.dsp.exec_cmd("dms ipc call workspace-rename open"
 
 -- === Move Workspaces ===
 
-hl.bind("SUPER + SHIFT + Page_Down", hl.dsp.window.move({ direction = "e+1" }))
+hl.bind("SUPER + SHIFT + Page_Down", hl.dsp.window.move({ workspace = "e+1" }))
 
-hl.bind("SUPER + SHIFT + Page_Up", hl.dsp.window.move({ direction = "e-1" }))
+hl.bind("SUPER + SHIFT + Page_Up", hl.dsp.window.move({ workspace = "e-1" }))
 
-hl.bind("SUPER + SHIFT + U", hl.dsp.window.move({ direction = "e+1" }))
+hl.bind("SUPER + SHIFT + U", hl.dsp.window.move({ workspace = "e+1" }))
 
-hl.bind("SUPER + SHIFT + I", hl.dsp.window.move({ direction = "e-1" }))
+hl.bind("SUPER + SHIFT + I", hl.dsp.window.move({ workspace = "e-1" }))
 
 -- === Mouse Wheel Navigation ===
 
@@ -190,9 +188,9 @@ hl.bind("SUPER + mouse_down", hl.dsp.focus({ workspace = "e+1" }))
 
 hl.bind("SUPER + mouse_up", hl.dsp.focus({ workspace = "e-1" }))
 
-hl.bind("SUPER + CTRL + mouse_down", hl.dsp.window.move({ direction = "e+1" }))
+hl.bind("SUPER + CTRL + mouse_down", hl.dsp.window.move({ workspace = "e+1" }))
 
-hl.bind("SUPER + CTRL + mouse_up", hl.dsp.window.move({ direction = "e-1" }))
+hl.bind("SUPER + CTRL + mouse_up", hl.dsp.window.move({ workspace = "e-1" }))
 
 -- === Numbered Workspaces ===
 
@@ -248,14 +246,13 @@ hl.bind("SUPER + bracketright", hl.dsp.layout("preselect r"))
 
 -- bind = SUPER, R, layoutmsg, togglesplit
 
-hl.bind("SUPER + CTRL + F", hl.dsp.window.resize({ x = exact, y = 100%, relative = true }))
+-- hl.bind("SUPER + CTRL + F", hl.dsp.window.resize({ x = exact, y = 100%, relative = true }))
 
 -- === Move/resize windows with mainMod + LMB/RMB and dragging ===
 
-hl.bind("SUPER + mouse:272", hl.dsp.window.move(nil), { mouse = true })
+hl.bind("SUPER + mouse:272", hl.dsp.window.drag(), { mouse = true })
 
--- TODO: manual review (unknown dispatcher: Resize window)
--- hl.bind("SUPER + mouse:273", hl.dsp.Resize window("resizewindow"))
+hl.bind("SUPER + mouse:273", hl.dsp.window.resize(), { mouse = true })
 
 -- === Move/resize windows with mainMod + LMB/RMB and dragging ===
 
@@ -265,13 +262,16 @@ hl.bind("SUPER + code:21", hl.dsp.window.resize({ x = 100, y = 0, relative = tru
 
 -- === Manual Sizing ===
 
-hl.bind("SUPER + minus", hl.dsp.window.resize({ x = -10%, y = 0, relative = true }))
+-- NOTE: percentage strings (x = "-10%") are rejected by this build's window.resize dispatcher.
+-- Original .conf used `resizeactive, -10% 0` etc. Left disabled pending upstream fix/docs;
+-- also SUPER+minus/equal collide with the numbered-workspace binds above (pre-existing in the old .conf too).
+-- hl.bind("SUPER + minus", hl.dsp.window.resize({ x = -10%, y = 0, relative = true }))
 
-hl.bind("SUPER + equal", hl.dsp.window.resize({ x = 10%, y = 0, relative = true }))
+-- hl.bind("SUPER + equal", hl.dsp.window.resize({ x = 10%, y = 0, relative = true }))
 
-hl.bind("SUPER + SHIFT + minus", hl.dsp.window.resize({ x = 0, y = -10%, relative = true }))
+-- hl.bind("SUPER + SHIFT + minus", hl.dsp.window.resize({ x = 0, y = -10%, relative = true }))
 
-hl.bind("SUPER + SHIFT + equal", hl.dsp.window.resize({ x = 0, y = 10%, relative = true }))
+-- hl.bind("SUPER + SHIFT + equal", hl.dsp.window.resize({ x = 0, y = 10%, relative = true }))
 
 -- === Screenshots ===
 
