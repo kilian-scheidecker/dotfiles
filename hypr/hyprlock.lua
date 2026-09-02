@@ -9,7 +9,7 @@
 hl.config({
     background = {
         --path = screenshot
-        path = "/home/kilian/Pictures/wallpapers/hyprpaper4.png",
+        path = "/home/kilian/Pictures/wallpapers/hyprpaper1.png",
         --color = $background
         blur_passes = 1,
         contrast = 1,
@@ -32,20 +32,21 @@ hl.config({
 
 hl.config({
     input-field = {
-        size = { 250, 60 },
+        size = { 320, 55 },
         outline_thickness = 0,
         dots_size = 0.2,
         -- Scale of input-field height, 0.2 - 0.8
         dots_spacing = 0.35,
         -- Scale of dots' absolute size, 0.0 - 1.0
         dots_center = true,
-        --outer_color = rgba(0, 0, 0, 0)
+        outer_color = { "rgba(75", 140, 216, "0.9)" },
         --outer_color = rgba(33ccffee) rgba(00ff99ee) 45deg
-        inner_color = { "rgba(90", 90, 90, "0)" },
-        font_color = { "rgba(51", 241, 255, "0.93)" },
+        inner_color = { "rgba(32", 36, 44, "0.55)" },
+        font_color = { "rgba(211", 218, 227, "0.93)" },
         fade_on_empty = false,
-        rounding = 25,
-        check_color = { "rgba(204", 34, 156, "1)" },
+        rounding = -1,
+        check_color = { "rgba(75", 140, 216, "1)" },
+        fail_color = { "rgba(194", 76, 57, "1)" },
         -- Placeholder text — white (note the double quotes)
         placeholder_text = "<i> </i>",
         --placeholder_text = <i><span foreground="#ffffffd0">Enter Password...</span></i>
@@ -63,11 +64,11 @@ hl.config({
 hl.config({
     label = {
         text = { "cmd[update:1000] echo $(date + %A", "%d %B )" },
-        color = { "rgba(242", 243, 244, "0.75)" },
+        color = { "rgba(211", 218, 227, "0.9)" },
         font_size = 30,
         --font_family = JetBrains Mono
-        font_family = "Eurostyle",
-        position = { 0, 310 },
+        font_family = "Open Sans",
+        position = { 0, 230 },
         halign = "center",
         valign = "center",
     },
@@ -79,11 +80,11 @@ hl.config({
 hl.config({
     label = {
         text = "cmd[update:1000] echo $(date + %H:%M )",
-        color = { "rgba(242", 243, 244, "0.75)" },
+        color = { "rgba(211", 218, 227, "0.9)" },
         font_size = 95,
         --font_family = JetBrains Mono Extrabold
-        font_family = "Eurostyle",
-        position = { 0, 230 },
+        font_family = "Open Sans",
+        position = { 0, 310 },
         halign = "center",
         valign = "center",
     },
@@ -100,7 +101,7 @@ hl.config({
         position = { 0, 0 },
         halign = "center",
         valign = "center",
-        border_color = { colors = { "rgba(33ccffee)", "rgba(00ff99ee)" }, angle = 45 },
+        border_color = { colors = { "rgba(4b8cd8ee)", "rgba(2b72c5ee)" }, angle = 45 },
     },
 })
 -- NOTE: Section 'image' may be a plugin or custom section; verify the output
