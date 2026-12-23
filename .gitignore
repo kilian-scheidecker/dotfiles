@@ -28,6 +28,7 @@ pulse
 pipewire
 session
 *.settings-ported
+htop
 
 #rc files
 filetypesrc
