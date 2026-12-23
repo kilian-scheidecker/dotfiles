@@ -146,6 +146,7 @@ hl.animation({ leaf = "border", enabled = true, speed = 3, bezier = "default" })
 hl.config({
     dwindle = {
         preserve_split = true,
+        force_split = 2,
     },
 })
 
@@ -165,6 +166,12 @@ hl.config({
     misc = {
         disable_hyprland_logo = true,
         disable_splash_rendering = true,
+    },
+})
+
+hl.config({
+    xwayland = {
+        force_zero_scaling = true,
     },
 })
 
@@ -287,6 +294,15 @@ hl.window_rule({
         class = "^(zoom)$",
     },
     float = true,
+})
+
+
+
+-- Ignore maximize requests from all apps (Hyprland default; kitty was opening maximized)
+hl.window_rule({
+    name  = "suppress-maximize-events",
+    match = { class = ".*" },
+    suppress_event = "maximize",
 })
 
 -- DMS windows floating by default
